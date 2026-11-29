@@ -10,12 +10,12 @@
       "name": "mostra",
       "source": "./",
       "description": "Communicate visually with the people you work for: write a React page, verify it, publish it behind a private link and get their answers back.",
-      "version": "0.22.0",
+      "version": "0.23.0",
       "author": {
         "name": "Mostra",
         "url": "https://github.com/mostra-dev"
       },
-      "homepage": "https://github.com/mostra-dev/mostra",
+      "homepage": "https://docs.mostradev.com",
       "repository": "https://github.com/mostra-dev/mostra-plugin",
       "license": "Apache-2.0",
       "keywords": [
