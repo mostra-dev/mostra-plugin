@@ -6,7 +6,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mostra/cli@1.0.1",
+        "@mostra/cli@1.0.2",
         "mcp",
         "--embedded"
       ]
